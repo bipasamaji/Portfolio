@@ -1,0 +1,25 @@
+{
+  "languages": {
+    "proficient": ["Python", "C++", "JavaScript", "HTML", "CSS"],
+    "familiar": []
+  },
+  "frameworksAndLibraries": {
+    "web": ["React.js", "Django"],
+    "data": ["Pandas", "NumPy", "Matplotlib", "Scikit-learn"]
+  },
+  "toolsAndPlatforms": {
+    "versionControl": ["Git", "GitHub"],
+    "authoring": ["LaTeX", "Sphinx"],
+    "ideAndCompute": ["VS Code", "Google Colab", "Blender"]
+  },
+  "databaseAndCloud": {
+    "databases": ["MySQL"],
+    "cloud": ["Google Cloud"]
+  },
+  "coreConcepts": [
+    "Data Structures & Algorithms",
+    "Object-Oriented Programming",
+    "RESTful APIs",
+    "Version Control"
+  ]
+}
