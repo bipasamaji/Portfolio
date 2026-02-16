@@ -4,7 +4,7 @@
     "familiar": []
   },
   "frameworksAndLibraries": {
-    "web": ["React.js", "Django"],
+    "web": ["React.js", "Django", "Node.js"],
     "data": ["Pandas", "NumPy", "Matplotlib", "Scikit-learn"]
   },
   "toolsAndPlatforms": {

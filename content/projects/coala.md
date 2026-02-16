@@ -40,7 +40,7 @@ It exposes an interactive interface that lets users adjust parameters and immedi
 
 ---
 
-## Resume-Style Highlights
+## Highlights
 
 - Designed the end-to-end ML pipeline: data preprocessing, feature engineering, model training, and evaluation.  
 - Wrapped the model in a **user-friendly Gradio app**, making complex predictions accessible to domain users.  

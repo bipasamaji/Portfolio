@@ -9,7 +9,13 @@ export default function TopBar() {
 
   const handleExport = () => {
     if (typeof window !== 'undefined') {
-      window.open('/export', '_blank', 'noopener,noreferrer');
+      // Create a temporary anchor element to trigger download
+      const link = document.createElement('a');
+      link.href = '/resume_bipasa.pdf';
+      link.download = 'Bipasa_Maji_Resume.pdf';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
     }
   };
 

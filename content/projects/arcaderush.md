@@ -37,7 +37,7 @@ The focus is on smooth gameplay, responsive UI, and an overall “arcade cabinet
 
 ---
 
-## Resume-Style Highlights
+## Highlights
 
 - Built a small game collection using React components and clean state management.  
 - Designed custom CSS to create a cohesive arcade theme without heavy design libraries.  

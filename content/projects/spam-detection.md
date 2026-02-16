@@ -35,7 +35,7 @@ Integrated data processing, feature extraction, and model training into a reprod
 
 ---
 
-## Resume-Style Highlights
+## Highlights
 
 - Implemented end-to-end data preprocessing, feature extraction, model selection, and evaluation.  
 - Tuned model hyperparameters to balance precision and recall for real-world usability.  

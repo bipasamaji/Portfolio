@@ -7,7 +7,7 @@
 
 ## 🎯 Role
 
-Serve as **Joint Secretary** of the Open Source Software Club, helping coordinate events, partnerships, and community initiatives around open source and tech.
+Served as **Joint Secretary** of the Open Source Software Club, helping coordinate events, partnerships, and community initiatives around open source and tech.
 
 ---
 

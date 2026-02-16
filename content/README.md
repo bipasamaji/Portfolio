@@ -1,14 +1,14 @@
 # 👋 Bipasa Maji
 
-**AI Research & Software Engineering**
+**Computer Engineering Student | Aspiring Software Developer**
 
-I build ML-powered systems and web applications that turn research into practical products, with a strong focus on clarity, reliability, and measurable impact.
+I build web applications and developer-focused projects, exploring areas like frontend development, backend systems, and basic machine learning. I enjoy turning ideas into working products while continuously learning and improving through hands-on projects.
 
 ---
 
 ## 🎯 Snapshot
 
-- **Current**: Bachelor of Engineering in Computer Science, Army Institute of Technology, Pune (CGPA: **8.9/10**, Aug 2023–Present)  
+- **Current**: Bachelor of Engineering in Computer Science, Army Institute of Technology, Pune (CGPA: **9.02/10**, Aug 2023–Present)  
 - **Previous**: Class 12th, Kendriya Vidyalaya Barrackpore (Army), West Bengal – **91.2%** (Jun 2022)  
 - **Recent Experience**: AI Research Intern – Prompt Engineering & Agent Evaluation at **Outlier (Remote, Oct 2024–May 2025)**
 
@@ -17,7 +17,7 @@ I build ML-powered systems and web applications that turn research into practica
 ## 📍 Location & Contact
 
 - Pune, India  
-- Email: **bmaji1309@gmail.com**  
+- Email: **bipasamaji73@gmail.com**  
 - GitHub: **github.com/bipasamaji**  
 - LinkedIn: **linkedin.com/in/bipasa-maji**
 

@@ -21,18 +21,18 @@ export interface ContactInfo {
 
 export const contact: ContactInfo = {
   name: "Bipasa Maji",
-  title: "AI Research & Software Engineering",
-  email: "bmaji1309@gmail.com",
+  title: "Computer Engineer | Open Source Enthusiast | Full-Stack Developer",
+  email: "bipasamaji73@gmail.com",
   location: "Pune, India",
   
   links: {
     github: "https://github.com/bipasamaji",
     linkedin: "https://linkedin.com/in/bipasa-maji",
-    resume: "/resume.pdf" // Update with actual resume link
+    resume: "https://drive.google.com/drive/folders/1A8Y5GOQyIRlLWjZjOSeVyroDVoCwbvE-?usp=sharing"
   },
   
   availability: {
-    status: "Available for internships and select collaborations",
+    status: "Available for internships and oppurtunities",
     interests: [
       "AI research & evaluation",
       "Full-stack development",

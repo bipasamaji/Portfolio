@@ -28,7 +28,7 @@ The tool focuses on showing how large populations of particles decay over time a
 
 ---
 
-## Resume-Style Highlights
+## Highlights
 
 - Built a simulation that closely mirrors theoretical expectations for **exponential decay**.  
 - Combined code, math, and visualization to translate an abstract physics concept into an interactive learning tool.  

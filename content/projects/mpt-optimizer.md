@@ -37,7 +37,7 @@ It helps users explore the risk–return trade-off across **30+ assets**, comput
 
 ---
 
-## Resume-Style Highlights
+## Highlights
 
 - Designed and implemented the **optimization engine** using Modern Portfolio Theory and convex optimization.  
 - Built REST APIs that expose portfolio creation, optimization, and results retrieval.  
